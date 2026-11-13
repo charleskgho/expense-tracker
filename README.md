@@ -2,6 +2,10 @@
 
 A small expense tracker built while learning React and TypeScript.
 
+**Live:** https://your-app.vercel.app
+
+![Expense Tracker](./expense-tracker-screenshot.png)
+
 ## Features
 
 - Add expenses with an amount, category and optional note
