@@ -74,6 +74,22 @@
   cursor: not-allowed;
 }
 
+.expense-amount {
+  flex-shrink: 0;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.expense-meta {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 /* ---------- filters ---------- */
 .filters {
   display: flex;

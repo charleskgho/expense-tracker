@@ -9,9 +9,13 @@ interface ExpenseItemProps {
 function ExpenseItem({expense, onDelete}: ExpenseItemProps) {
     return (
         <li>
-            {formatAmount(expense.amount)}
+            <span className="expense-amount">{formatAmount(expense.amount)}</span>
+            <span className="expense-meta">
+                {expense.category} · {expense.date}
+                {expense.note && ` · ${expense.note}`}
+            </span>
             <button type="button" onClick={() => onDelete(expense.id)}>
-            Delete
+                Delete
             </button>
        </li>
     )
