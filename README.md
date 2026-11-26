@@ -2,7 +2,7 @@
 
 A small expense tracker built while learning React and TypeScript.
 
-**Live:** https://your-app.vercel.app
+**Live:** https://expense-tracker-dun-three-14.vercel.app
 
 ![Expense Tracker](./expense-tracker-screenshot.png)
 
